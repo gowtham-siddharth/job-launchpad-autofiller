@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Job Launchpad</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f9fafb;
+      color: #111827;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e5e7eb;
+      padding: 20px 24px;
+    }
+
+    header a {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #4f46e5;
+      text-decoration: none;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 48px auto;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 48px 56px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      font-size: 0.875rem;
+      color: #6b7280;
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-top: 36px;
+      margin-bottom: 10px;
+      color: #111827;
+    }
+
+    p { margin-bottom: 14px; }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    ul li { margin-bottom: 6px; }
+
+    a { color: #4f46e5; }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #9ca3af;
+      padding: 32px 24px;
+    }
+
+    @media (max-width: 640px) {
+      main { margin: 24px 16px; padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="https://joblaunchpad.app">Job Launchpad</a>
+</header>
+
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: June 10, 2026 &nbsp;·&nbsp; Last updated: June 10, 2026</p>
+
+  <p>This Privacy Policy describes how Job Launchpad ("we", "us", or "our") handles information collected through the <strong>Job Launchpad Autofill</strong> Chrome extension and the joblaunchpad.app website (collectively, the "Service").</p>
+
+  <h2>1. Information We Collect</h2>
+  <p>To provide autofill functionality, we collect the information you choose to enter into your profile:</p>
+  <ul>
+    <li>Contact details (name, email address, phone number, location)</li>
+    <li>Professional information (resume content, work history, education, skills)</li>
+    <li>Links (LinkedIn, portfolio, personal website)</li>
+    <li>Saved Q&amp;A answers you create for common application questions</li>
+    <li>Application history and progress you track through the extension</li>
+  </ul>
+  <p>We also collect standard account information (email address and password hash) when you create a Job Launchpad account, processed through Firebase Authentication.</p>
+
+  <h2>2. How We Use Your Information</h2>
+  <p>Your information is used solely to operate the Service:</p>
+  <ul>
+    <li>Autofilling job application forms on supported ATS portals with your saved profile data</li>
+    <li>Storing and retrieving your Q&amp;A bank and application history</li>
+    <li>Authenticating your account and gating premium features</li>
+    <li>Responding to support requests you initiate</li>
+  </ul>
+  <p>We do <strong>not</strong> use your data for advertising, profiling, or any purpose unrelated to autofilling job applications.</p>
+
+  <h2>3. Data Storage</h2>
+  <p>Profile data, Q&amp;A answers, and application history are stored locally in your browser using the Chrome <code>storage</code> API. Account authentication state is managed through Firebase (Google Cloud), with your account data stored in Firestore under your unique user ID.</p>
+
+  <h2>4. Data Sharing</h2>
+  <p>We do not sell, rent, or share your personal information with third parties, except:</p>
+  <ul>
+    <li><strong>Firebase / Google Cloud</strong> – for authentication and cloud storage of your account data, subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+    <li><strong>Legal requirements</strong> – if required by law or to protect our legal rights.</li>
+  </ul>
+
+  <h2>5. Permissions Used by the Extension</h2>
+  <p>The extension requests the following browser permissions, each used only for its stated purpose:</p>
+  <ul>
+    <li><strong>storage / unlimitedStorage</strong> – saves your profile and application data locally in your browser.</li>
+    <li><strong>tabs</strong> – reads the current tab's URL to detect supported ATS portals and activate autofill.</li>
+    <li><strong>contextMenus</strong> – adds a right-click menu for quick access to autofill features.</li>
+    <li><strong>sidePanel</strong> – displays a persistent side panel UI while you browse job applications.</li>
+    <li><strong>Host permissions (all URLs)</strong> – required to inject the autofill script into the many unique ATS domains used by individual employers (e.g., company.myworkdayjobs.com), which cannot be enumerated in advance.</li>
+  </ul>
+
+  <h2>6. Data Retention and Deletion</h2>
+  <p>Your locally stored data persists until you clear it via the extension's settings or uninstall the extension. Your account data in Firebase is retained until you delete your account. To request account deletion, contact us at <a href="mailto:team@joblaunchpad.app">team@joblaunchpad.app</a>.</p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>The Service is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe we have inadvertently collected such information, please contact us and we will delete it promptly.</p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>We may update this policy from time to time. When we do, we will revise the "Last updated" date above. Continued use of the Service after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>9. Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+  <p><a href="mailto:team@joblaunchpad.app">team@joblaunchpad.app</a><br>
+  <a href="https://joblaunchpad.app" target="_blank" rel="noopener">https://joblaunchpad.app</a></p>
+</main>
+
+<footer>
+  &copy; 2026 Job Launchpad. All rights reserved.
+</footer>
+
+</body>
+</html>
